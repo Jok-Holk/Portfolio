@@ -166,20 +166,6 @@
         border-top: 2px solid var(--color-neon);
         box-shadow: 0 -10px 30px -18px rgb(252 3 253 / 0.55);
     }
-
-    /* The logo's dashes, sparkles and diamonds as hero artwork, inlined from src/assets/logo/motif.svg. */
-    .hero-motif {
-        position: absolute;
-        z-index: -1;
-        top: -20px;
-        right: -4%;
-        width: min(980px, 72vw);
-        height: 760px;
-        opacity: 0.2;
-        pointer-events: none;
-        -webkit-mask-image: linear-gradient(to left, #000 55%, transparent);
-        mask-image: linear-gradient(to left, #000 55%, transparent);
-    }
 }
 
 @media (prefers-reduced-motion: no-preference) {
